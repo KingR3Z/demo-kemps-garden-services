@@ -30,8 +30,8 @@ export const client = {
   twitter: "",
 
   // Reviews
-  googleRating: "5.0",
-  reviewCount: "0",
+  googleRating: "5",
+  reviewCount: "5",
 
   // Services
   services: [
@@ -79,9 +79,11 @@ export const client = {
 
   // Reviews — placeholder
   reviews: [
-    { name: "Happy Customer", rating: 5, text: "Excellent work, very professional team. Would highly recommend to anyone looking for quality landscaping.", date: "2025" },
-    { name: "Satisfied Client", rating: 5, text: "Transformed our garden completely. Great communication throughout the project.", date: "2025" },
-    { name: "Local Resident", rating: 5, text: "Reliable, punctual and the finished result exceeded our expectations.", date: "2025" },
+    { name: "Thomas Harrison", rating: 5, text: "Matt was fantastic. Our garden had been untouched for 3+ years and he really brought it back to life. Can’t get over how much they did and too such a high standard! ", date: "8 months ago" },
+    { name: "Nidhi Dhekne", rating: 5, text: "Matt and Tyler did a really an amazing job in our garden . It looks so clean and tidy now and I’m really happy with how it turned out ! Highly recommend him to anyone looking for help with their garden or fencing - really happy with the results ! ", date: "7 months ago" },
+    { name: "Humberto Mogetti", rating: 5, text: "Brilliant work done in my property by these guys, they went above and beyond and made the front porch look amazing. Strongly recommend.  ", date: "3 years ago" },
+    { name: "Ivy lives life", rating: 5, text: "Mat delivered a well trimmed cherry laurel that was causing chaos in our front garden. It was amazing the amount of work he completed before the given time I need to leave for work. Everything was cleared away and he tidied up some the old …  ", date: "Edited 7 years ago" },
+    { name: "Phil Milton", rating: 5, text: "Mat and his team were asked to clear parts of our garden for an extension to our house.  They have done an excellent job, listening carefully to the spec, and totally exceeding expectations in their delivery.  It was a tough job - a well …  ", date: "8 years ago" },
   ] as { name: string; rating: number; text: string; date: string; badge?: string }[],
 
   // SEO
